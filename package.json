@@ -1,0 +1,10 @@
+{
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "mysql2": "^3.14.3",
+    "neo4j-driver": "^5.28.1"
+  }
+}
